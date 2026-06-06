@@ -127,3 +127,10 @@ lib/
     ├── operational_panel_content.dart
     └── profile_content.dart
 ```
+# 📑 Documentação
+
+## Apresentação (Pitch)
+
+A apresentação completa do projeto pode ser acessada abaixo:
+
+📄 [Abrir PDF do Pitch](docs/Global Solution - ArrakisNet.pdf)
